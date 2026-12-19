@@ -1,0 +1,25 @@
+cd ~/Downloads/asmed-linux-driver
+
+cat > .gitignore <<'EOF'
+# Linux kernel module build artefacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.symvers
+modules.order
+.*.cmd
+
+# Compiled userspace and test binaries
+userspace/asmedctl
+tests/blocking_test
+tests/nonblock_test
+tests/poll_test
+
+# Backup files
+*.bak
+
+# Editor files
+*~
+*.swp
+EOF
